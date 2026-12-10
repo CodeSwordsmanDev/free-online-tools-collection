@@ -363,3 +363,5 @@ Tools prefer local computation in your browser, so files and text stay on your d
 ## Copyright
 
 Documentation and screenshots in this repository describe CodeSwordsman online tools and are copyrighted by CodeSwordsman. Linking to the tools is welcome; please credit the source and do not copy the whole site or its page copy.
+
+The documentation and screenshots are licensed under [CC BY 4.0](LICENSE): you may copy, redistribute and adapt them, including commercially, as long as you credit the source and link to the license. The online tools themselves are hosted on the website and are not covered by this license.
