@@ -1,4 +1,4 @@
-# Code & Formatting Tools (10)
+# Code & Formatting Tools (12)
 
 Code utilities for everyday development: multi-language code formatting, minification, JavaScript obfuscation, SCSS compilation and an in-browser sandbox editor. Use them when a snippet arrives with broken indentation, when you need a compact build of a script, or when you want to try a small piece of HTML/CSS/JS without setting up a local toolchain.
 
@@ -13,8 +13,10 @@ Code utilities for everyday development: multi-language code formatting, minific
 | SCSS to CSS Compiler | Compile SCSS to CSS online with nested, expanded and compressed output styles | [Open](https://codeswordsman.com/en-US/tools/scss-compiler) |
 | JS Obfuscator | Obfuscate JavaScript online with light, medium and strong presets covering string arrays | [Open](https://codeswordsman.com/en-US/tools/js-obfuscator) |
 | SVG Optimizer | Remove comments | [Open](https://codeswordsman.com/en-US/tools/svg-optimizer) |
+| Gzip & Brotli Compress | Compress text or files with gzip, deflate (zlib) and brotli locally in your browser | [Open](https://codeswordsman.com/en-US/tools/gzip-brotli) |
 | Online Sandbox Editor | A browser-only online sandbox for HTML, CSS and JavaScript with split-pane editing | [Open](https://codeswordsman.com/en-US/tools/sandbox-editor) |
 | Code to Image | Render code snippets as crisp images with highlighting, themes | [Open](https://codeswordsman.com/en-US/tools/code-to-image) |
+| XPath & CSS Selector Tester | Test XPath and CSS selectors online | [Open](https://codeswordsman.com/en-US/tools/xpath-css-tester) |
 <!-- AUTO:TOOLS_END -->
 
 ## Screenshot

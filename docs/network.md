@@ -1,4 +1,4 @@
-# Network & API Tools (12)
+# Network & API Tools (13)
 
 API debugging and network troubleshooting tools: an online HTTP request debugger, cURL to code conversion, WebSocket testing, DNS lookup, IP and MAC address generators, User-Agent parsing, cookie and header handling, and an HTTP status code reference. Useful for checking request headers, reproducing a browser call as a cURL command, or verifying a WebSocket endpoint.
 
@@ -8,6 +8,7 @@ API debugging and network troubleshooting tools: an online HTTP request debugger
 | HTTP API Debugger | CodeSwordsman HTTP API Debugger is a completely free | [Open](https://codeswordsman.com/en-US/tools/http-debugger) |
 | WebSocket Tester | CodeSwordsman WebSocket Tester is a powerful online WebSocket debugger that supports… | [Open](https://codeswordsman.com/en-US/tools/websocket-tester) |
 | cURL to Code Converter | Convert cURL commands into Python, JavaScript, Node.js, Go, PHP or Java request code | [Open](https://codeswordsman.com/en-US/tools/curl-converter) |
+| OpenAPI Spec Parser | Parse OpenAPI 3.x and Swagger 2.0 documents (JSON or YAML) locally in your browser | [Open](https://codeswordsman.com/en-US/tools/openapi-toolkit) |
 | URL Parser | Online URL parsing tool to analyze URL components | [Open](https://codeswordsman.com/en-US/tools/url-parser) |
 | User-Agent Toolkit | Parse User-Agent strings into browser, engine, OS, device and CPU details | [Open](https://codeswordsman.com/en-US/tools/user-agent-toolkit) |
 | Cookie Converter | Convert Cookie strings to JSON and back while preserving Path, Domain, Expires | [Open](https://codeswordsman.com/en-US/tools/cookie-converter) |

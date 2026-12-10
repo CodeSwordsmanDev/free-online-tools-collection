@@ -1,4 +1,4 @@
-# JSON & Data Format Tools (21)
+# JSON & Data Format Tools (22)
 
 Format, validate, compare and convert JSON in the browser. Paste an API response to beautify or minify it, flatten nested objects, check it against a JSON Schema, or convert JSON to entity classes, PHP arrays, XML, YAML and CSV. There are also SQL and YAML helpers — DDL to Go struct, DDL to PHP array, JSON to SQL — plus generators for mock data and config files. Everything is processed locally, so your payloads never leave the page.
 
@@ -18,6 +18,7 @@ Format, validate, compare and convert JSON in the browser. Paste an API response
 | SQL DDL to Entity | Turn CREATE TABLE statements into TypeScript interfaces, Java entities or C# classes | [Open](https://codeswordsman.com/en-US/tools/sql-ddl-to-entity) |
 | SQL Result Converter & Diff | Convert SQL query results, CSV, TSV or INSERT statements into Markdown tables, CSV | [Open](https://codeswordsman.com/en-US/tools/sql-result-converter) |
 | JSON ↔ SQL INSERT Converter | Turn JSON arrays into escaped INSERT statements, or parse INSERT statements back into JSON | [Open](https://codeswordsman.com/en-US/tools/json-sql-converter) |
+| SQL Table Designer & DDL Generator | Design a table visually and generate MySQL or PostgreSQL DDL in real time | [Open](https://codeswordsman.com/en-US/tools/sql-table-designer) |
 | CSV/JSON Converter | Convert between CSV and JSON formats for convenient data processing | [Open](https://codeswordsman.com/en-US/tools/csv-json-converter) |
 | XML to JSON Converter | Convert XML to JSON and back with configurable attribute prefix, text key | [Open](https://codeswordsman.com/en-US/tools/xml-json-converter) |
 | TOML / JSON / YAML Converter | Convert between TOML, JSON and YAML config formats with position-aware parse errors | [Open](https://codeswordsman.com/en-US/tools/toml-converter) |

@@ -1,4 +1,4 @@
-# Text & Content Tools (19)
+# Text & Content Tools (20)
 
 Text handling tools for documentation, data cleanup and content checks: regex testing with live highlighting, text diff, character and word counting, case and full-width conversion, Unicode and text encoding conversion, Pinyin conversion, Markdown editing, AI prompt generation and text-to-speech. Everything runs in the browser, which makes them convenient for quick edits without uploading drafts anywhere.
 
@@ -16,6 +16,7 @@ Text handling tools for documentation, data cleanup and content checks: regex te
 | Chinese to Pinyin | Convert Chinese text to pinyin with tone marks, without tones, or as initials | [Open](https://codeswordsman.com/en-US/tools/pinyin-converter) |
 | HTML Text Encoding Toolkit | Convert HTML to a JavaScript string, strip HTML tags | [Open](https://codeswordsman.com/en-US/tools/text-encoding-toolkit) |
 | HTML to Markdown Converter | Convert HTML to Markdown with headings, lists, tables, code blocks | [Open](https://codeswordsman.com/en-US/tools/html-to-markdown) |
+| Mojibake Detector & Fixer | Detect and fix garbled Chinese text caused by encoding mismatches | [Open](https://codeswordsman.com/en-US/tools/mojibake-fixer) |
 | Variable Naming Converter | Convert between different naming conventions, such as camel case, snake case, etc | [Open](https://codeswordsman.com/en-US/tools/variable-naming-converter) |
 | Regex Tester | Online regex testing tool to verify matching results | [Open](https://codeswordsman.com/en-US/tools/regex-tester) |
 | Regex Code Generator | Test a regular expression with live match highlighting | [Open](https://codeswordsman.com/en-US/tools/regex-code-generator) |

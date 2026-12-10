@@ -1,4 +1,4 @@
-# Dev & Ops Tools (7)
+# Dev & Ops Tools (9)
 
 Configuration generators for developers and operators: Nginx visual configuration with hardware-based tuning suggestions, Dockerfile generation, Docker Compose generation, Kubernetes YAML generation, systemd unit generation, iptables rule generation with visualization, and .gitignore template generation. Pick the options and copy a working config instead of hunting through docs and fixing indentation by hand.
 
@@ -9,9 +9,11 @@ Configuration generators for developers and operators: Nginx visual configuratio
 | Dockerfile Generator | Generate Dockerfile and .dockerignore by stack, with multi-stage builds | [Open](https://codeswordsman.com/en-US/tools/dockerfile-generator) |
 | Kubernetes YAML Generator | Generate Deployment, Service | [Open](https://codeswordsman.com/en-US/tools/kubernetes-yaml-generator) |
 | Nginx Visual Config Generator | CodeSwordsman Nginx Visual Config Generator is a powerful online visual tool supporting… | [Open](https://codeswordsman.com/en-US/tools/nginx-config-generator) |
+| Apache .htaccess Generator | Generate Apache .htaccess rules visually: HTTPS and www redirects, SPA fallback | [Open](https://codeswordsman.com/en-US/tools/apache-htaccess) |
 | systemd Unit Generator | Generate systemd service, timer and socket units with deployment and log commands | [Open](https://codeswordsman.com/en-US/tools/systemd-generator) |
 | Linux Firewall Rule Visual Generator | One-stop visual generation of iptables, UFW, nftables firewall rules | [Open](https://codeswordsman.com/en-US/tools/iptables-generator) |
 | .gitignore Generator | Build a .gitignore from language, framework | [Open](https://codeswordsman.com/en-US/tools/gitignore-generator) |
+| Access Log Analyzer | Parse Nginx and Apache access logs locally in your browser | [Open](https://codeswordsman.com/en-US/tools/log-analyzer) |
 <!-- AUTO:TOOLS_END -->
 
 ## Screenshot
